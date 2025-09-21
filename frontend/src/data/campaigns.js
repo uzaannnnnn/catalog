@@ -1,0 +1,42 @@
+export const campaigns = [
+  {
+    id: "c1",
+    name: "Promo Norigo Buy 1 Get 1",
+    image: "/images/campaigns/norigo.webp",
+    desc: "Beli 1 gratis 1 Norigo Roll",
+    discountValueUnit: null,
+    discountValueCtn: null,
+  },
+  {
+    id: "c2",
+    name: "Diskon Greenfields 10%",
+    image: "/images/campaigns/images.jpg",
+    desc: "Potongan harga 10% untuk Greenfields 950ml",
+    discountValueUnit: 0.1,
+    discountValueCtn: null,
+  },
+  {
+    id: "c3",
+    name: "Diskon Norigo per Carton 5%",
+    image: "/images/campaigns/norigo.webp",
+    desc: "Diskon 5% per carton Norigo",
+    discountValueUnit: null,
+    discountValueCtn: 0.05,
+  },
+  {
+    id: "c4",
+    name: "Indomie Rasa Baru Gratis 1",
+    image: "/images/campaigns/indomie.jpg",
+    desc: "Gratis 1 Indomie setiap pembelian 5 pcs",
+    discountValueUnit: null,
+    discountValueCtn: null,
+  },
+  {
+    id: "c5",
+    name: "Diskon Aqua 20%",
+    image: "/images/campaigns/aqua.jpg",
+    desc: "Diskon 20% untuk Aqua ukuran 1.5L",
+    discountValueUnit: 0.2,
+    discountValueCtn: null,
+  },
+];
